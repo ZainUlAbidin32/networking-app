@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/networking-app/static/css/main.eaa18b32.css",
+    "main.js": "/networking-app/static/js/main.52be9566.js",
+    "static/js/496.17a2e0f1.chunk.js": "/networking-app/static/js/496.17a2e0f1.chunk.js",
+    "static/media/linkedin.png": "/networking-app/static/media/linkedin.f249b38224ca41a0b909.png",
+    "index.html": "/networking-app/index.html",
+    "main.eaa18b32.css.map": "/networking-app/static/css/main.eaa18b32.css.map",
+    "main.52be9566.js.map": "/networking-app/static/js/main.52be9566.js.map",
+    "496.17a2e0f1.chunk.js.map": "/networking-app/static/js/496.17a2e0f1.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.eaa18b32.css",
+    "static/js/main.52be9566.js"
+  ]
+}
